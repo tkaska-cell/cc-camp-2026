@@ -5,7 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="googlebot" content="noindex, nofollow">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>ClaudeCode Camp 2026 企画書（社内閲覧用）</title>
+<script>
+// Service Worker残骸を強制クリーンアップ（staticrypt版から切替時の対策）
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister()));
+  if(window.caches){caches.keys().then(ks=>ks.forEach(k=>caches.delete(k)));}
+}
+</script>
 <style>
 :root{
   --ink:#1A1915; --paper:#FBFAF6; --cream:#F5F1E8;
